@@ -1,3 +1,8 @@
+html {
+  width: 100%;
+  overflow-x: hidden;
+}
+
 body {
   margin: 0;
   font-family: Roboto, Helvetica, Arial, sans-serif;
@@ -535,7 +540,7 @@ body {
   .p-element {
     max-width: 100%;
     margin-left: 18px;
-    margin-right: 0;
+    margin-right: 18px;
     padding-left: 10px;
     padding-right: 10px;
     box-sizing: border-box;
@@ -544,7 +549,7 @@ body {
   .layout {
     max-width: 95%;
     margin-left: 10px;
-    margin-right: 0;
+    margin-right: 10px;
     padding-left: 10px;
     padding-right: 10px;
     box-sizing: border-box;
@@ -554,9 +559,11 @@ body {
   .blog {
     text-align: center;
     margin-left: 15px;
+    margin-right: 15px;
   }
   .h2 {
     margin-left: 15px;
+    margin-right: 15px;
     max-width: 100%;
     padding-right: 10px;
     padding-left: 10px;
@@ -567,7 +574,7 @@ body {
     width: 100%;
     max-width: 90%;
     margin-left: 15px;
-    margin-right: 0;
+    margin-right: 15px;
   }
 
   .style-image {
@@ -579,6 +586,7 @@ body {
 
   .left2 {
     margin-left: 15px;
+    margin-right: 15px;
   }
 }
 
